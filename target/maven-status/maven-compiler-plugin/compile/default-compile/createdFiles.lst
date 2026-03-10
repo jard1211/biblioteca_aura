@@ -1,0 +1,15 @@
+med\voll\api\infra\exceptions\GestorDeErrores$DatosErrorValidacion.class
+med\voll\api\infra\security\DatosTokenJWT.class
+med\voll\api\repository\AutorRepository.class
+med\voll\api\service\AutorService.class
+med\voll\api\repository\LibroRepository.class
+med\voll\api\infra\exceptions\GestorDeErrores.class
+med\voll\api\infra\security\SecurityConfigurations.class
+med\voll\api\dto\DatosRespuestaGutendex.class
+med\voll\api\ApiApplication.class
+med\voll\api\entity\Autor.class
+med\voll\api\service\ConsumoApiService.class
+med\voll\api\service\LibroService.class
+med\voll\api\dto\DatosAutor.class
+med\voll\api\entity\Libro.class
+med\voll\api\dto\DatosLibro.class
